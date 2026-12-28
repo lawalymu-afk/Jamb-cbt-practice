@@ -20,5 +20,5 @@ A Computer-Based Test (CBT) practice app built with Python. It helps JAMB candid
 - Tkinter (for GUI)
 
 ## Author
-Lawal Yusuf Muhammad
+Lawal yahaya Muhammad
 Built for JAMB
